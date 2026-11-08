@@ -1,6 +1,19 @@
 # PIC_QuickDevBoard
 Small and simple PIC16F &amp; PIC24F Development Board with Programming Support for PICKit
 
+## 📖 The Book
+
+This project is **Chapter 1, "PIC QuickDev Board"**, in a book:
+
+**Chips, Code, and Cartridges: Turn Curiosity into Creation with 13 Hands-On Projects, from 8-bit Classics to FPGAs**
+
+It walks through thirteen of my own hardware and software projects, from 8-bit classics to FPGAs, for beginners and curious makers. Each chapter explains how one project works and how to build it, with colour diagrams and real code from its repository.
+
+### 👉 [Get the book on Amazon](https://link.amazon/B013Yaq9y)
+
+<sub>As an Amazon Associate, the author earns from qualifying purchases. Buying through this link
+supports these projects at no extra cost to you.</sub>
+
 Rev 2.3
 - Added demo project for all three suported PIC models
 - Changed LED to PORT RB4 to be compatible with the 3 PICs supported by the board
