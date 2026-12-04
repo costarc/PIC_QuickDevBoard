@@ -14,7 +14,7 @@ It walks through thirteen of my own hardware and software projects, from 8-bit c
 <sub>As an Amazon Associate, the author earns from qualifying purchases. Buying through this link
 supports these projects at no extra cost to you.</sub>
 
-### 🛒 [The MSXPi board and the author's books, sold direct](https://store.retro-cpu.co.uk/)
+### 🛒 [The PIC QuickDevBoard, sold direct](https://store.retro-cpu.co.uk/product.php?p=pic-quickdevboard) · [The author's books](https://store.retro-cpu.co.uk/)
 
 Rev 2.3
 - Added demo project for all three suported PIC models
